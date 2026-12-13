@@ -62,7 +62,7 @@ jobs:
           echo "Preview never came up at $PREVIEW_URL — failing rather than auditing a stale/empty page."
           exit 1
 
-      - uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+      - uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           urls: |
             ${{ env.PREVIEW_URL }}/
